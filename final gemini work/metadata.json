@@ -1,0 +1,10 @@
+{
+  "name": "Automart",
+  "description": "Ghana's premier vehicle marketplace. Browse, compare, and list cars (including Ghanaian Kantanka) with AI search, real-time GHS price tracking, buyer-seller chat, and interactive vehicle history reports.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
